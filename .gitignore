@@ -1,0 +1,46 @@
+# R and RStudio local state
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Renviron
+.Rprofile.local
+.Rout
+*.Rout
+# macOS and editor files
+.DS_Store
+__MACOSX/
+*.swp
+.vscode/
+# Raw data, generated artifacts, and cached model objects
+/data/raw/
+/data/processed/
+/results/
+/figures/
+*.parquet
+*.rds
+*.RDS
+*.rda
+*.RData
+# Keep curated, redistribution-approved report assets separately.
+# Secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+# LaTeX build products (source and bibliography are tracked)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.nav
+*.snm
+*.vrb
+# renv local libraries (track renv.lock and activation files if adopted)
+renv/library/
+renv/staging/
